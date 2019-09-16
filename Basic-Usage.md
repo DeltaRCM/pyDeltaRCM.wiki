@@ -1,0 +1,1 @@
+Basic usage of pyDeltaRCM is through a .yaml file, where the user can specify the values of variables needed during the DeltaRCM calculations. 
